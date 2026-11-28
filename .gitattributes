@@ -1,0 +1,7 @@
+# Preserve newly backed-up files exactly across Windows/Linux.
+/snapshots/** -text
+/skills/06-browser-automation/ai-browser-profile-init/** -text
+/skills/06-browser-automation/ai-browser-profile-use/** -text
+/skills/06-browser-automation/controlled-cdp-chrome/** -text
+/skills/02-code-quality/independent-rewrite-review/** -text
+/skills/07-research-analysis/poe2-guide-research/** -text

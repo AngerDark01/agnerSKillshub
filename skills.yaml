@@ -32,6 +32,7 @@ categories:
       - receiving-code-review
       - testing-generator
       - security-best-practices
+      - independent-rewrite-review
 
   03-frontend-architecture:
     description: Frontend project structure, module boundaries, and state architecture.
@@ -67,6 +68,9 @@ categories:
     skills:
       - chrome-cdp
       - chrome-cdp-setup
+      - ai-browser-profile-init
+      - ai-browser-profile-use
+      - controlled-cdp-chrome
       - playwright
       - screenshot
 
@@ -77,6 +81,7 @@ categories:
       - product-landscape
       - tech-stack-scout
       - hv-analysis
+      - poe2-guide-research
 
   08-product-discovery-strategy:
     description: Product discovery, customer research, positioning, and strategy frameworks.

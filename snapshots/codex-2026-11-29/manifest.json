@@ -1,0 +1,553 @@
+{
+  "schema": "codex-personal-skills-backup.v1",
+  "captured_date": "2026-11-29",
+  "personal_skills": 43,
+  "files": [
+    {
+      "skill": "ai-browser-profile-init",
+      "file": "SKILL.md",
+      "repository_path": "skills/06-browser-automation/ai-browser-profile-init/SKILL.md",
+      "bytes": 5157,
+      "sha256": "ad89004d131c9b88e6eb8bc43608a3174e47cd9bba9e6889c9bdd75c27b13c30",
+      "source_sha256": "ad89004d131c9b88e6eb8bc43608a3174e47cd9bba9e6889c9bdd75c27b13c30",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ai-browser-profile-init",
+      "file": "agents/openai.yaml",
+      "repository_path": "skills/06-browser-automation/ai-browser-profile-init/agents/openai.yaml",
+      "bytes": 235,
+      "sha256": "15e7dfb3837a04358622fc57a94f58975ab8259662d7146c42ec292fa3ad9433",
+      "source_sha256": "15e7dfb3837a04358622fc57a94f58975ab8259662d7146c42ec292fa3ad9433",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ai-browser-profile-use",
+      "file": "SKILL.md",
+      "repository_path": "skills/06-browser-automation/ai-browser-profile-use/SKILL.md",
+      "bytes": 6464,
+      "sha256": "1f2c09ce94e2286b8d012220c39fc72782d46675638fee08fc62509a980d9608",
+      "source_sha256": "1f2c09ce94e2286b8d012220c39fc72782d46675638fee08fc62509a980d9608",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ai-browser-profile-use",
+      "file": "agents/openai.yaml",
+      "repository_path": "skills/06-browser-automation/ai-browser-profile-use/agents/openai.yaml",
+      "bytes": 232,
+      "sha256": "6f24d2f9eced70a95da2c7d382b90a30c15d726b7d7122673e47aef6965a851b",
+      "source_sha256": "6f24d2f9eced70a95da2c7d382b90a30c15d726b7d7122673e47aef6965a851b",
+      "content_matches_local": true
+    },
+    {
+      "skill": "brainstorming",
+      "file": "SKILL.md",
+      "repository_path": "skills/01-planning-execution/brainstorming/SKILL.md",
+      "bytes": 3237,
+      "sha256": "44c5f2c2000b8e9126411f0a6620cd4ad7bfe1bf085cc5e3e98a34ad6e02f5d0",
+      "source_sha256": "44c5f2c2000b8e9126411f0a6620cd4ad7bfe1bf085cc5e3e98a34ad6e02f5d0",
+      "content_matches_local": true
+    },
+    {
+      "skill": "bundle-size-optimizer",
+      "file": "SKILL.md",
+      "repository_path": "skills/04-frontend-performance/bundle-size-optimizer/SKILL.md",
+      "bytes": 6463,
+      "sha256": "52d9e29c09548b3c7023023e81a32ccb8d4dcc489a8f6b185db46ca2131b506f",
+      "source_sha256": "52d9e29c09548b3c7023023e81a32ccb8d4dcc489a8f6b185db46ca2131b506f",
+      "content_matches_local": true
+    },
+    {
+      "skill": "chrome-cdp",
+      "file": "SKILL.md",
+      "repository_path": "snapshots/codex-2026-11-29/chrome-cdp/SKILL.md",
+      "bytes": 2835,
+      "sha256": "4235d8d2ccf03a134024d52648c1de252820374126c156a251a18b6e20a10806",
+      "source_sha256": "4235d8d2ccf03a134024d52648c1de252820374126c156a251a18b6e20a10806",
+      "content_matches_local": true
+    },
+    {
+      "skill": "chrome-cdp",
+      "file": "scripts/cdp",
+      "repository_path": "snapshots/codex-2026-11-29/chrome-cdp/scripts/cdp",
+      "bytes": 1016,
+      "sha256": "c6bbced7f28d941b80b71617d562f548e4f4342491baf1a8f4b6a92b46e09665",
+      "source_sha256": "c6bbced7f28d941b80b71617d562f548e4f4342491baf1a8f4b6a92b46e09665",
+      "content_matches_local": true
+    },
+    {
+      "skill": "chrome-cdp",
+      "file": "scripts/cdp.mjs",
+      "repository_path": "snapshots/codex-2026-11-29/chrome-cdp/scripts/cdp.mjs",
+      "bytes": 31932,
+      "sha256": "81da523f04790bae3539456e08200b36c5dfe608703eb90e2f84747fbac2e953",
+      "source_sha256": "81da523f04790bae3539456e08200b36c5dfe608703eb90e2f84747fbac2e953",
+      "content_matches_local": true
+    },
+    {
+      "skill": "chrome-cdp-setup",
+      "file": "SKILL.md",
+      "repository_path": "snapshots/codex-2026-11-29/chrome-cdp-setup/SKILL.md",
+      "bytes": 4809,
+      "sha256": "6b26a6ee5e74438f40174ec67809a3ea9a5072d75d8dbf05b2c695b230afaca5",
+      "source_sha256": "6b26a6ee5e74438f40174ec67809a3ea9a5072d75d8dbf05b2c695b230afaca5",
+      "content_matches_local": true
+    },
+    {
+      "skill": "codebase-ontology",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/codebase-ontology/SKILL.md",
+      "bytes": 15730,
+      "sha256": "864d2212f2f4171e9e31f7c9f2c8da96951d088808fbfd92ac8e1526aff8d375",
+      "source_sha256": "864d2212f2f4171e9e31f7c9f2c8da96951d088808fbfd92ac8e1526aff8d375",
+      "content_matches_local": true
+    },
+    {
+      "skill": "codebase-ontology",
+      "file": "references/CODEBASE_TEMPLATE.md",
+      "repository_path": "skills/02-code-quality/codebase-ontology/references/CODEBASE_TEMPLATE.md",
+      "bytes": 52752,
+      "sha256": "fcbd38f881eefeeb8c0306e5dee3e2d1c4ccc72d24fff21e3abcc3f645f0afc7",
+      "source_sha256": "fcbd38f881eefeeb8c0306e5dee3e2d1c4ccc72d24fff21e3abcc3f645f0afc7",
+      "content_matches_local": true
+    },
+    {
+      "skill": "codebase-ontology",
+      "file": "references/ITERATION_LOG_TEMPLATE.md",
+      "repository_path": "skills/02-code-quality/codebase-ontology/references/ITERATION_LOG_TEMPLATE.md",
+      "bytes": 10317,
+      "sha256": "644abc2227b2d18670d4bbf42e013ad7d457410f2a3889c7d46d76bf66c4fd86",
+      "source_sha256": "644abc2227b2d18670d4bbf42e013ad7d457410f2a3889c7d46d76bf66c4fd86",
+      "content_matches_local": true
+    },
+    {
+      "skill": "continuous-discovery",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/continuous-discovery/SKILL.md",
+      "bytes": 5109,
+      "sha256": "b0bdcccec4c21fa6f9f768f7f79ca95bd43f28c9434be2e138b0dc664eba4116",
+      "source_sha256": "b0bdcccec4c21fa6f9f768f7f79ca95bd43f28c9434be2e138b0dc664eba4116",
+      "content_matches_local": true
+    },
+    {
+      "skill": "controlled-cdp-chrome",
+      "file": "SKILL.md",
+      "repository_path": "skills/06-browser-automation/controlled-cdp-chrome/SKILL.md",
+      "bytes": 1762,
+      "sha256": "a7c3d82281e243a7e51662d2e3bb566257e12cd9cc7df520593ce06b60faec65",
+      "source_sha256": "a7c3d82281e243a7e51662d2e3bb566257e12cd9cc7df520593ce06b60faec65",
+      "content_matches_local": true
+    },
+    {
+      "skill": "controlled-cdp-chrome",
+      "file": "agents/openai.yaml",
+      "repository_path": "skills/06-browser-automation/controlled-cdp-chrome/agents/openai.yaml",
+      "bytes": 252,
+      "sha256": "290e7eff61e89da3b408562cea8fa634e4c33d759ebf9d185c6553623fe54f38",
+      "source_sha256": "290e7eff61e89da3b408562cea8fa634e4c33d759ebf9d185c6553623fe54f38",
+      "content_matches_local": true
+    },
+    {
+      "skill": "customer-journey-map",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/customer-journey-map/SKILL.md",
+      "bytes": 8919,
+      "sha256": "223c29c3019d209400946e1ff3279b688d9ed8ad530c0f949196c838c55dc2ad",
+      "source_sha256": "223c29c3019d209400946e1ff3279b688d9ed8ad530c0f949196c838c55dc2ad",
+      "content_matches_local": true
+    },
+    {
+      "skill": "design-sprint",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/design-sprint/SKILL.md",
+      "bytes": 6200,
+      "sha256": "1c1d041cba6978f953c7cda006bbc4bf8f4a9984b585c374a51021b4c55f1511",
+      "source_sha256": "1c1d041cba6978f953c7cda006bbc4bf8f4a9984b585c374a51021b4c55f1511",
+      "content_matches_local": true
+    },
+    {
+      "skill": "design-system-architect",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/design-system-architect/SKILL.md",
+      "bytes": 7244,
+      "sha256": "1139f9f60d8a507a84f40c8c23c4ec50f490f22d87a037983bdbd00bd36e48d4",
+      "source_sha256": "1139f9f60d8a507a84f40c8c23c4ec50f490f22d87a037983bdbd00bd36e48d4",
+      "content_matches_local": true
+    },
+    {
+      "skill": "executing-plans",
+      "file": "SKILL.md",
+      "repository_path": "skills/01-planning-execution/executing-plans/SKILL.md",
+      "bytes": 2626,
+      "sha256": "01bde5adab8a44f026698f219fd081920e1e24689a47a19b0e75c9abb7c51b03",
+      "source_sha256": "01bde5adab8a44f026698f219fd081920e1e24689a47a19b0e75c9abb7c51b03",
+      "content_matches_local": true
+    },
+    {
+      "skill": "feature-prioritization",
+      "file": "SKILL.md",
+      "repository_path": "skills/09-requirements-docs/feature-prioritization/SKILL.md",
+      "bytes": 5360,
+      "sha256": "a3d00b34f527f4f9a83982713d91086ad725265228a5d788980b69b7c4fe0757",
+      "source_sha256": "a3d00b34f527f4f9a83982713d91086ad725265228a5d788980b69b7c4fe0757",
+      "content_matches_local": true
+    },
+    {
+      "skill": "figma-to-component",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/figma-to-component/SKILL.md",
+      "bytes": 6393,
+      "sha256": "75d34c9036e9808ab975c746e3b40eb3dcb65dfa3c8edb397162449b4641e568",
+      "source_sha256": "75d34c9036e9808ab975c746e3b40eb3dcb65dfa3c8edb397162449b4641e568",
+      "content_matches_local": true
+    },
+    {
+      "skill": "frontend-architecture-designer",
+      "file": "SKILL.md",
+      "repository_path": "skills/03-frontend-architecture/frontend-architecture-designer/SKILL.md",
+      "bytes": 8248,
+      "sha256": "fa8690cefdb836571d1b973315228882475c061a252bbfd8320057a968f838b5",
+      "source_sha256": "fa8690cefdb836571d1b973315228882475c061a252bbfd8320057a968f838b5",
+      "content_matches_local": true
+    },
+    {
+      "skill": "frontend-code-reviewer",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/frontend-code-reviewer/SKILL.md",
+      "bytes": 6264,
+      "sha256": "93e637e2f27fc068404c2dfad8b98c6bbaf43421a39d3a9dcdbf59ec3cfaed2a",
+      "source_sha256": "93e637e2f27fc068404c2dfad8b98c6bbaf43421a39d3a9dcdbf59ec3cfaed2a",
+      "content_matches_local": true
+    },
+    {
+      "skill": "frontend-performance-analyzer",
+      "file": "SKILL.md",
+      "repository_path": "skills/04-frontend-performance/frontend-performance-analyzer/SKILL.md",
+      "bytes": 7191,
+      "sha256": "e6fd29702925a0c968d630a42099f71f7b20975cf98a4f96e071683be092ba74",
+      "source_sha256": "e6fd29702925a0c968d630a42099f71f7b20975cf98a4f96e071683be092ba74",
+      "content_matches_local": true
+    },
+    {
+      "skill": "frontend-refactor",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/frontend-refactor/SKILL.md",
+      "bytes": 5913,
+      "sha256": "7270ecae35a3a7f65bee2e7e724991bc966b636169d1f128ad8b5a70f76eca4a",
+      "source_sha256": "7270ecae35a3a7f65bee2e7e724991bc966b636169d1f128ad8b5a70f76eca4a",
+      "content_matches_local": true
+    },
+    {
+      "skill": "independent-rewrite-review",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/independent-rewrite-review/SKILL.md",
+      "bytes": 4243,
+      "sha256": "a1cbf2c59796ad3ae64d63e66b635e54537133aa9dd12ddc9b9db711c4a17018",
+      "source_sha256": "a1cbf2c59796ad3ae64d63e66b635e54537133aa9dd12ddc9b9db711c4a17018",
+      "content_matches_local": true
+    },
+    {
+      "skill": "independent-rewrite-review",
+      "file": "agents/openai.yaml",
+      "repository_path": "skills/02-code-quality/independent-rewrite-review/agents/openai.yaml",
+      "bytes": 125,
+      "sha256": "4d5894734f01628679ac2507c7e5d862ac857664ac924cc5282c86aefe8c8f0e",
+      "source_sha256": "4d5894734f01628679ac2507c7e5d862ac857664ac924cc5282c86aefe8c8f0e",
+      "content_matches_local": true
+    },
+    {
+      "skill": "independent-rewrite-review",
+      "file": "references/review_protocol.md",
+      "repository_path": "skills/02-code-quality/independent-rewrite-review/references/review_protocol.md",
+      "bytes": 2823,
+      "sha256": "e576a674fd7d05a35a5ca3b0e1736b81a3ade048eb13530c971850431f7ae615",
+      "source_sha256": "e576a674fd7d05a35a5ca3b0e1736b81a3ade048eb13530c971850431f7ae615",
+      "content_matches_local": true
+    },
+    {
+      "skill": "inspired-product",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/inspired-product/SKILL.md",
+      "bytes": 3797,
+      "sha256": "ba1feac4c10dd9f78e8178a914c541862dcd2e2ab3ed784a1a47f6393179a445",
+      "source_sha256": "ba1feac4c10dd9f78e8178a914c541862dcd2e2ab3ed784a1a47f6393179a445",
+      "content_matches_local": true
+    },
+    {
+      "skill": "interaction-flow-designer",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/interaction-flow-designer/SKILL.md",
+      "bytes": 4869,
+      "sha256": "b408b333d0cf4edfae95b205e958ffd33bb2c08ea68047057c24584b5c5fe2d6",
+      "source_sha256": "b408b333d0cf4edfae95b205e958ffd33bb2c08ea68047057c24584b5c5fe2d6",
+      "content_matches_local": true
+    },
+    {
+      "skill": "jobs-to-be-done",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/jobs-to-be-done/SKILL.md",
+      "bytes": 3442,
+      "sha256": "55e30f56642b02761e9216d50407a1358ea75aaaf58fdb605e2e3ba0d673d3ce",
+      "source_sha256": "55e30f56642b02761e9216d50407a1358ea75aaaf58fdb605e2e3ba0d673d3ce",
+      "content_matches_local": true
+    },
+    {
+      "skill": "lean-ux",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/lean-ux/SKILL.md",
+      "bytes": 6376,
+      "sha256": "39cfd7d88a75d7f4358e6c81b7e76a78bdce35664d7eb14f1b48ea7c1cd2fd8d",
+      "source_sha256": "39cfd7d88a75d7f4358e6c81b7e76a78bdce35664d7eb14f1b48ea7c1cd2fd8d",
+      "content_matches_local": true
+    },
+    {
+      "skill": "microinteraction-designer",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/microinteraction-designer/SKILL.md",
+      "bytes": 6200,
+      "sha256": "e428af3078b8041b83e97265a0362b4fefd4232c2dd95444735b5ba7672e914d",
+      "source_sha256": "e428af3078b8041b83e97265a0362b4fefd4232c2dd95444735b5ba7672e914d",
+      "content_matches_local": true
+    },
+    {
+      "skill": "mom-test",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/mom-test/SKILL.md",
+      "bytes": 4312,
+      "sha256": "3397d732d7c6ca0475d07ac9be806cc8c93b875be9ce16d55a7069637338d609",
+      "source_sha256": "3397d732d7c6ca0475d07ac9be806cc8c93b875be9ce16d55a7069637338d609",
+      "content_matches_local": true
+    },
+    {
+      "skill": "obviously-awesome",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/obviously-awesome/SKILL.md",
+      "bytes": 4276,
+      "sha256": "fd1484b62bce94ce56e3636d5901ffa14d70a2ba8e925ae3787bdc449b7bdc96",
+      "source_sha256": "fd1484b62bce94ce56e3636d5901ffa14d70a2ba8e925ae3787bdc449b7bdc96",
+      "content_matches_local": true
+    },
+    {
+      "skill": "poe2-guide-research",
+      "file": "SKILL.md",
+      "repository_path": "skills/07-research-analysis/poe2-guide-research/SKILL.md",
+      "bytes": 4931,
+      "sha256": "4c70f017d05ebac15e6d7592a7f492bc57ff0259b58af393553062b87b7b5692",
+      "source_sha256": "4c70f017d05ebac15e6d7592a7f492bc57ff0259b58af393553062b87b7b5692",
+      "content_matches_local": true
+    },
+    {
+      "skill": "poe2-guide-research",
+      "file": "agents/openai.yaml",
+      "repository_path": "skills/07-research-analysis/poe2-guide-research/agents/openai.yaml",
+      "bytes": 243,
+      "sha256": "d8c6921057d76073e2f6bb83468e4733a4d6729a4011697aeabd9d9ea7481fb3",
+      "source_sha256": "d8c6921057d76073e2f6bb83468e4733a4d6729a4011697aeabd9d9ea7481fb3",
+      "content_matches_local": true
+    },
+    {
+      "skill": "poe2-guide-research",
+      "file": "references/source-and-query-playbook.md",
+      "repository_path": "skills/07-research-analysis/poe2-guide-research/references/source-and-query-playbook.md",
+      "bytes": 5490,
+      "sha256": "39c53b3b5bfbb690185df044126c72cb4b5a4bf5b4957db245d93a2fa7a57d5f",
+      "source_sha256": "39c53b3b5bfbb690185df044126c72cb4b5a4bf5b4957db245d93a2fa7a57d5f",
+      "content_matches_local": true
+    },
+    {
+      "skill": "prd-writer",
+      "file": "SKILL.md",
+      "repository_path": "skills/09-requirements-docs/prd-writer/SKILL.md",
+      "bytes": 4471,
+      "sha256": "cdaf699ec08235542d68061f8656d75b541a3afe413c4c884e5e6993681a26e6",
+      "source_sha256": "cdaf699ec08235542d68061f8656d75b541a3afe413c4c884e5e6993681a26e6",
+      "content_matches_local": true
+    },
+    {
+      "skill": "project-structure-manager",
+      "file": "SKILL.md",
+      "repository_path": "skills/03-frontend-architecture/project-structure-manager/SKILL.md",
+      "bytes": 6861,
+      "sha256": "0d343aaf1c65328fc616327dcac896ac2ad69ba539d758e26f1958ce4c4cbda7",
+      "source_sha256": "0d343aaf1c65328fc616327dcac896ac2ad69ba539d758e26f1958ce4c4cbda7",
+      "content_matches_local": true
+    },
+    {
+      "skill": "react-render-optimizer",
+      "file": "SKILL.md",
+      "repository_path": "skills/04-frontend-performance/react-render-optimizer/SKILL.md",
+      "bytes": 8194,
+      "sha256": "d7bbfe7771466fcf96911c04a1f4f868f825b28555c7efa2e7d48941e5a94215",
+      "source_sha256": "d7bbfe7771466fcf96911c04a1f4f868f825b28555c7efa2e7d48941e5a94215",
+      "content_matches_local": true
+    },
+    {
+      "skill": "receiving-code-review",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/receiving-code-review/SKILL.md",
+      "bytes": 5302,
+      "sha256": "0ab0ee922db9384bc754d419ec1c1b42300b4a705af6938782ea57970ac1717c",
+      "source_sha256": "0ab0ee922db9384bc754d419ec1c1b42300b4a705af6938782ea57970ac1717c",
+      "content_matches_local": true
+    },
+    {
+      "skill": "requesting-code-review",
+      "file": "code-reviewer.md",
+      "repository_path": "skills/02-code-quality/requesting-code-review/code-reviewer.md",
+      "bytes": 3459,
+      "sha256": "5ab6284538715a6e4b6739ab032967b91ba47491904737362e77a6e26bfa81ed",
+      "source_sha256": "5ab6284538715a6e4b6739ab032967b91ba47491904737362e77a6e26bfa81ed",
+      "content_matches_local": true
+    },
+    {
+      "skill": "requesting-code-review",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/requesting-code-review/SKILL.md",
+      "bytes": 3286,
+      "sha256": "bedd0f6fc985c68398c1dd12da61fe0ee47c2cff1caed2dd314ad2378917a568",
+      "source_sha256": "bedd0f6fc985c68398c1dd12da61fe0ee47c2cff1caed2dd314ad2378917a568",
+      "content_matches_local": true
+    },
+    {
+      "skill": "state-management-architect",
+      "file": "SKILL.md",
+      "repository_path": "skills/03-frontend-architecture/state-management-architect/SKILL.md",
+      "bytes": 8635,
+      "sha256": "9f9b23237bb3ed73051955e9ab9141b99952dffa47764dbdf6075d981de11df7",
+      "source_sha256": "9f9b23237bb3ed73051955e9ab9141b99952dffa47764dbdf6075d981de11df7",
+      "content_matches_local": true
+    },
+    {
+      "skill": "subagent-driven-development",
+      "file": "SKILL.md",
+      "repository_path": "skills/01-planning-execution/subagent-driven-development/SKILL.md",
+      "bytes": 3841,
+      "sha256": "6f79f03f4769d8344efba3f43331b0fe933429ef94c4cc1f6a6d3cc561ac5982",
+      "source_sha256": "6f79f03f4769d8344efba3f43331b0fe933429ef94c4cc1f6a6d3cc561ac5982",
+      "content_matches_local": true
+    },
+    {
+      "skill": "systematic-debugging",
+      "file": "defense-in-depth.md",
+      "repository_path": "skills/02-code-quality/systematic-debugging/defense-in-depth.md",
+      "bytes": 3730,
+      "sha256": "b6949efaaf6c186265a2004f88e48b097486583f17a35a5d03d94d23317cbaa6",
+      "source_sha256": "b6949efaaf6c186265a2004f88e48b097486583f17a35a5d03d94d23317cbaa6",
+      "content_matches_local": true
+    },
+    {
+      "skill": "systematic-debugging",
+      "file": "root-cause-tracing.md",
+      "repository_path": "skills/02-code-quality/systematic-debugging/root-cause-tracing.md",
+      "bytes": 3410,
+      "sha256": "87902665e4861cb859eed786b0c50ad8bb8cebca157ae006fa0e6d552fdba66e",
+      "source_sha256": "87902665e4861cb859eed786b0c50ad8bb8cebca157ae006fa0e6d552fdba66e",
+      "content_matches_local": true
+    },
+    {
+      "skill": "systematic-debugging",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/systematic-debugging/SKILL.md",
+      "bytes": 8600,
+      "sha256": "c27519cfd5638077d2e768ba1cb2e6a88fb6f98024161a74a98d9eb23ffb3135",
+      "source_sha256": "c27519cfd5638077d2e768ba1cb2e6a88fb6f98024161a74a98d9eb23ffb3135",
+      "content_matches_local": true
+    },
+    {
+      "skill": "testing-generator",
+      "file": "SKILL.md",
+      "repository_path": "skills/02-code-quality/testing-generator/SKILL.md",
+      "bytes": 7945,
+      "sha256": "4539dbcb26b522c42303eebb10350341f4a26655aa50f45d2e4e8f18eecbcd03",
+      "source_sha256": "4539dbcb26b522c42303eebb10350341f4a26655aa50f45d2e4e8f18eecbcd03",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ui-component-generator",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/ui-component-generator/SKILL.md",
+      "bytes": 6319,
+      "sha256": "103b56713bd291b55566292779b8d000b5ee71d903d8481b09f3b6c91d1cc8e0",
+      "source_sha256": "103b56713bd291b55566292779b8d000b5ee71d903d8481b09f3b6c91d1cc8e0",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ui-style-analyst",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/ui-style-analyst/SKILL.md",
+      "bytes": 5412,
+      "sha256": "250c37af4c8b0d8a4b1688526687f02256e9f882f8773be8ebdb747b64d1efc6",
+      "source_sha256": "250c37af4c8b0d8a4b1688526687f02256e9f882f8773be8ebdb747b64d1efc6",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ui-style-analyst",
+      "file": "references/analysis-framework.md",
+      "repository_path": "skills/05-ui-design-ux/ui-style-analyst/references/analysis-framework.md",
+      "bytes": 5861,
+      "sha256": "d01aaffd54f53c58b07b4e80ca196c3b757098052c17ad770c8cd4a16b7958ed",
+      "source_sha256": "d01aaffd54f53c58b07b4e80ca196c3b757098052c17ad770c8cd4a16b7958ed",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ui-style-analyst",
+      "file": "references/output-template.md",
+      "repository_path": "skills/05-ui-design-ux/ui-style-analyst/references/output-template.md",
+      "bytes": 6120,
+      "sha256": "fbeb9e67c8bc869b0a24ef017d98458eecabf16a553fea93cefa6ee89a642059",
+      "source_sha256": "fbeb9e67c8bc869b0a24ef017d98458eecabf16a553fea93cefa6ee89a642059",
+      "content_matches_local": true
+    },
+    {
+      "skill": "user-personas",
+      "file": "SKILL.md",
+      "repository_path": "skills/08-product-discovery-strategy/user-personas/SKILL.md",
+      "bytes": 4788,
+      "sha256": "7380a92e153f843a27d2b464e4266ec3112ea481835398df533ead47a01b414f",
+      "source_sha256": "7380a92e153f843a27d2b464e4266ec3112ea481835398df533ead47a01b414f",
+      "content_matches_local": true
+    },
+    {
+      "skill": "user-stories",
+      "file": "SKILL.md",
+      "repository_path": "skills/09-requirements-docs/user-stories/SKILL.md",
+      "bytes": 4663,
+      "sha256": "b7bdbd926fad07b24758f08319e1826b5112fa88027c687b4de367a3f1893d5f",
+      "source_sha256": "b7bdbd926fad07b24758f08319e1826b5112fa88027c687b4de367a3f1893d5f",
+      "content_matches_local": true
+    },
+    {
+      "skill": "ux-heuristic-reviewer",
+      "file": "SKILL.md",
+      "repository_path": "skills/05-ui-design-ux/ux-heuristic-reviewer/SKILL.md",
+      "bytes": 8118,
+      "sha256": "dff5ef99f5ddaeda134eb7056ee41e1c55d0c919374107e630b82e5623551d81",
+      "source_sha256": "dff5ef99f5ddaeda134eb7056ee41e1c55d0c919374107e630b82e5623551d81",
+      "content_matches_local": true
+    },
+    {
+      "skill": "writing-plans",
+      "file": "SKILL.md",
+      "repository_path": "skills/01-planning-execution/writing-plans/SKILL.md",
+      "bytes": 3509,
+      "sha256": "7d64dfbfff93579a590d51c52e51393e4fb4b56cc0b656310a5fa9039c567731",
+      "source_sha256": "7d64dfbfff93579a590d51c52e51393e4fb4b56cc0b656310a5fa9039c567731",
+      "content_matches_local": true
+    }
+  ],
+  "center_skill_count": 70,
+  "local_variants": [
+    "chrome-cdp",
+    "chrome-cdp-setup"
+  ],
+  "source_modified": false,
+  "hash_policy": "SHA256 of Git blob bytes. Source hash also recorded; existing text may differ only in line endings.",
+  "excluded": [
+    ".system",
+    "auth.json",
+    "config.toml",
+    "chat-history",
+    "credentials",
+    "browser-profile-data"
+  ]
+}

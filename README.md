@@ -70,3 +70,22 @@ git push origin master
 ```
 
 Use a normal push unless branch history must also be replaced.
+
+## Codex skills backup (2026-11-29)
+
+The Center now contains 70 categorized skills. Five personal skills were collected
+through Skillshare's review inbox and promoted into the existing categories.
+The manifest at snapshots/codex-2026-11-29/manifest.json maps all 59 files of the
+43 local Codex personal skills to repository paths and SHA-256 hashes.
+
+Existing browser keepalive improvements in the Center remain unchanged. The two
+machine-local browser variants are retained separately in that snapshot directory.
+Built-in .system skills, accounts, credentials, chats, browser profiles, and raw
+Codex configuration are excluded. No sync was applied to the active Codex install.
+
+Current Windows Skills Center:
+D:/PROJECT/multiagent_workspcae/skillshare_data/agnerSKillshub/skills
+
+The active repository branch is master (main is an older branch). New clones should
+use git clone --branch master https://github.com/AngerDark01/agnerSKillshub.git.
+See INSTALL.md for recovery instructions.

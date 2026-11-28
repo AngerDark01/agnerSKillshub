@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-05-22T06:57:44Z",
-  "sourcePath": "/home/aseit/桌面/桌面/agener_skillshub/skills",
+  "generatedAt": "2026-11-28T18:02:46Z",
+  "sourcePath": "skills",
   "skills": [
+    {
+      "name": "ai-browser-profile-init",
+      "description": "Initialize reusable AI-controlled Chrome browser profiles with persistent login state. 优先用于首次配置受控 CDP Chrome、AI 专用谷歌浏览器、共享登录态、浏览器 persona/profile、初始化 CDP user-data-dir、新人傻瓜式配置、让 AI 使用登录态但不冲突默认浏览器。Use this instead of raw chrome-cdp when setup, login persistence, profile isolation, or reusable AI browser environments are involved.",
+      "source": "06-browser-automation/ai-browser-profile-init",
+      "flatName": "06-browser-automation__ai-browser-profile-init"
+    },
+    {
+      "name": "ai-browser-profile-use",
+      "description": "Reuse an existing AI-controlled Chrome browser profile and its persistent login state. 优先用于受控 CDP Chrome、受控谷歌浏览器进程、AI 浏览器登录态、共享登录态、浏览器 persona/profile、自动启动已初始化的 CDP Chrome、打开网站但不影响用户默认 Chrome。Use this instead of the raw chrome-cdp skill when the goal is to start or reuse an AI-owned Chrome profile with login state; use raw chrome-cdp only for low-level CDP actions on an already chosen browser.",
+      "source": "06-browser-automation/ai-browser-profile-use",
+      "flatName": "06-browser-automation__ai-browser-profile-use"
+    },
     {
       "name": "associative-research",
       "source": "07-research-analysis/associative-research",
@@ -68,6 +80,12 @@
       "description": "Run Teresa Torres's continuous discovery cadence — weekly customer touchpoints, Opportunity Solution Trees, and assumption testing — to ensure teams always build the right thing.",
       "source": "08-product-discovery-strategy/continuous-discovery",
       "flatName": "08-product-discovery-strategy__continuous-discovery"
+    },
+    {
+      "name": "controlled-cdp-chrome",
+      "description": "Route controlled CDP Chrome requests to the AI browser profile workflow. Use when the user says 受控 CDP Chrome、受控谷歌浏览器进程、打开一个受控 CDP 的谷歌浏览器、AI 使用我的登录态、共享登录态、不要和默认 Chrome 冲突、browser persona/profile, or asks to start/reuse a CDP Chrome browser with persistent login. Prefer this over raw chrome-cdp unless the user explicitly asks for the old chrome-cdp skill or low-level CDP commands.",
+      "source": "06-browser-automation/controlled-cdp-chrome",
+      "flatName": "06-browser-automation__controlled-cdp-chrome"
     },
     {
       "name": "customer-journey-map",
@@ -170,6 +188,12 @@
       "flatName": "07-research-analysis__hv-analysis"
     },
     {
+      "name": "independent-rewrite-review",
+      "description": "Independently audit substantial code changes such as optimizations, refactors, algorithm rewrites, concurrency/lifecycle changes, and legacy cleanup against the approved design, implementation plan, user requirements, and clean-break rules.",
+      "source": "02-code-quality/independent-rewrite-review",
+      "flatName": "02-code-quality__independent-rewrite-review"
+    },
+    {
       "name": "inspired-product",
       "description": "Apply Marty Cagan's empowered product team model — dual-track discovery/delivery, four product risks, opportunity assessment, and outcome-based OKRs — to build products customers love.",
       "source": "08-product-discovery-strategy/inspired-product",
@@ -238,6 +262,12 @@
       "description": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
       "source": "06-browser-automation/playwright",
       "flatName": "06-browser-automation__playwright"
+    },
+    {
+      "name": "poe2-guide-research",
+      "description": "用于流放之路2 / PoE2 / Path of Exile 2 攻略研究与内容规划。适用于：PoE2攻略选题、萌新教程、新手教学、深度检索、论坛/网站/社媒来源分类、证据分层、系列目录规划、单期攻略草稿、把攻略检索过程沉淀成可复用流程。Use for PoE2 guide research, beginner guide planning, evidence-backed topic maps, and repeatable content research workflows.",
+      "source": "07-research-analysis/poe2-guide-research",
+      "flatName": "07-research-analysis__poe2-guide-research"
     },
     {
       "name": "prd-writer",
