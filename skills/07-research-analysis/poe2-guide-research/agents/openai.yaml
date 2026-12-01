@@ -1,0 +1,4 @@
+interface:
+  display_name: "PoE2 Guide Research"
+  short_description: "Research PoE2 guide topics with evidence."
+  default_prompt: "Use $poe2-guide-research to research PoE2 beginner guide topics and produce an evidence-backed content plan."

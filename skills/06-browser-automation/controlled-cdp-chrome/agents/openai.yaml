@@ -1,0 +1,4 @@
+interface:
+  display_name: "Controlled CDP Chrome"
+  short_description: "Route controlled CDP Chrome tasks to AI browser profiles."
+  default_prompt: "Use $controlled-cdp-chrome to open a controlled CDP Chrome process with the AI browser profile."

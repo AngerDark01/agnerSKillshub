@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Browser Profile Init"
+  short_description: "Create reusable AI-controlled Chrome profiles."
+  default_prompt: "Use $ai-browser-profile-init to set up a reusable AI-controlled Chrome browser profile."

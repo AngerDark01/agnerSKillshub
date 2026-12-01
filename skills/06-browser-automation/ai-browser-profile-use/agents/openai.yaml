@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Browser Profile Use"
+  short_description: "Reuse AI-controlled Chrome login profiles."
+  default_prompt: "Use $ai-browser-profile-use to open a site with an existing AI-controlled Chrome profile."
